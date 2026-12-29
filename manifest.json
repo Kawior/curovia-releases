@@ -1,15 +1,15 @@
 {
-    "version": "0.10.2",
+    "version": "0.12.0",
     "files": [
         {
             "path": "client.jar",
-            "size": 454039,
-            "sha256": "70aa52ad0aa998d0ac82c03fc91cfb4c1a7224a7ee186e3191127b731f902d4a"
+            "size": 455743,
+            "sha256": "b4c494ec08d9c7edab5877fdd9df7ee9a4569d9bb1309d55ff0d1c377b42a275"
         },
         {
             "path": "common.jar",
-            "size": 572799,
-            "sha256": "faf181a7212915c53129aae839f52d019a6c9f82f6d1fc4cde05a48df776569a"
+            "size": 588078,
+            "sha256": "1686a1a131ab5c2d0d685ea6031b1f50b217ed0e2a7c538d815cea24ff7f8bd0"
         },
         {
             "path": "gdx-1.14.2.jar",
